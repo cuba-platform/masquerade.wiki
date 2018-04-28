@@ -64,3 +64,13 @@ _$(TextField, byCubaId(<cubaId>))
               .shouldHave(Conditions.value(<value>)
 ```
 All the standard conditions are also available.
+
+## DateField
+
+To set the value to the DateField, use the `setDateValue()` method. The value passed to the method must 
+have the following format: `DDMMYYYY`:
+
+```
+_$(DateField, byCubaId(<cubaId>))
+              .setDateValue('DDMMYYYY')
+```
