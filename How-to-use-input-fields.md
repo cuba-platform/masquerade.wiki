@@ -49,3 +49,17 @@ All the standard conditions are also available:
 ```
 _$(PickerField, byCubaId(<cubaId>)).shouldBe(Conditions.VISIBLE)
 ```
+## TextField
+
+To set the value to the TextField, use the `value` attribute
+```
+_$(TextField, byCubaId(<cubaId>))
+        .value = 'value'
+```
+To check the values of the TextField use the special `Conditions.value` condition:
+
+```
+_$(TextField, byCubaId(<cubaId>))
+                    .shouldHave(Conditions.value(<value>)
+```
+All the standard conditions are also available.
