@@ -72,5 +72,15 @@ have the following format: `DDMMYYYY`:
 
 ```
 _$(DateField, byCubaId(<cubaId>))
-              .setDateValue('DDMMYYYY')
+              .setDateValue(<DDMMYYYY>)
 ```
+To check the values of the TextField use the special `Conditions.value` condition. The value passed to the method must 
+have the following format: `DDMMYYYY`:
+
+```
+_$(TextField, byCubaId(<cubaId>))
+                    .shouldHave(Conditions.value(<DDMMYYYY>)
+```
+All the standard conditions are also available.
+
+## DateTimeField
