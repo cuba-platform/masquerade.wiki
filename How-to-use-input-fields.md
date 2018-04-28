@@ -48,3 +48,4 @@ All the standard conditions are also available:
 
 ```
 _$(PickerField, byCubaId(<cubaId>)).shouldBe(Conditions.VISIBLE)
+```
