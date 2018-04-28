@@ -10,8 +10,8 @@ Another way is to filter the drop-down list and select the necessary value from 
 
 ```
 _$(LookupField, <cubaId>).setFilter(<filter_value>)
-                    .getOptionsPopup()
-                    .select(<value>)
+                .getOptionsPopup()
+                .select(<value>)
 ```
 Sometimes it is needed to check, that the drop-down list contains the required values. 
 To do so use the special `visibleOptions` condition:
@@ -25,8 +25,8 @@ on the first page, it is useful to filter the values first:
 
 ```
 _$(LookupField, <cubaId>).setFilter(<filter_value>)
-                    .getOptionsPopup()
-                    .shouldHave(visibleOptions(<value>))
+                .getOptionsPopup()
+                .shouldHave(visibleOptions(<value>))
 ```
 ## PickerField
 To set the value to the PickerField, click the lookup button:
@@ -42,24 +42,25 @@ To check the values of the PickerField use the special `Conditions.value` condit
 
 ```
 _$(PickerField, byCubaId(<cubaId>))
-                    .shouldHave(Conditions.value(<value>)
+                .shouldHave(Conditions.value(<value>)
 ```
 All the standard conditions are also available:
 
 ```
-_$(PickerField, byCubaId(<cubaId>)).shouldBe(Conditions.VISIBLE)
+_$(PickerField, byCubaId(<cubaId>))
+                .shouldBe(Conditions.VISIBLE)
 ```
 ## TextField
 
 To set the value to the TextField, use the `value` attribute
 ```
 _$(TextField, byCubaId(<cubaId>))
-        .value = 'value'
+              .value = 'value'
 ```
 To check the values of the TextField use the special `Conditions.value` condition:
 
 ```
 _$(TextField, byCubaId(<cubaId>))
-                    .shouldHave(Conditions.value(<value>)
+              .shouldHave(Conditions.value(<value>)
 ```
 All the standard conditions are also available.
