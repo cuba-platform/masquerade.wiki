@@ -74,13 +74,31 @@ have the following format: `DDMMYYYY`:
 _$(DateField, byCubaId(<cubaId>))
               .setDateValue(<DDMMYYYY>)
 ```
-To check the values of the TextField use the special `Conditions.value` condition. The value passed to the method must 
+To check the values of the DateField use the special `Conditions.value` condition. The value passed to the method must 
 have the following format: `DDMMYYYY`:
 
 ```
-_$(TextField, byCubaId(<cubaId>))
+_$(DateField, byCubaId(<cubaId>))
                     .shouldHave(Conditions.value(<DDMMYYYY>)
 ```
 All the standard conditions are also available.
 
 ## DateTimeField
+
+To set the value to the DateTimeField, use the `setDateValue()` and `setTimeValue()` methods. The value passed to the date 
+method must have the following format: `DDMMYYYY`. The value passed to the time method must have the following 
+format: `hhmm`:
+
+```
+_$(DateTimeField, byCubaId(<cubaId>))
+                  .setDateValue(<DDMMYYYY>)
+                  .setTimeValue(<hhmm>)
+```
+To check the values of the DateTimeField use the special `Conditions.value` condition. The value passed to the method must 
+have the following format: `DDMMYYYY`:
+
+```
+_$(DateTimeField, byCubaId(<cubaId>))
+                  .shouldHave(Conditions.value(<DDMMYYYY>)
+```
+All the standard conditions are also available.
