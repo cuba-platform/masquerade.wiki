@@ -1,0 +1,30 @@
+## LookupField
+
+There are two ways to set the value in the LookupField component. The first way is to use `setValue()` method:
+
+```
+_$(LookupField, byCubaId(<cubaId>))
+                .setValue(<value>)
+```
+Another way is to filter the drop-down list and select the necessary value from the filtered list:
+
+```
+_$(LookupField, <cubaId>).setFilter(<filter_value>)
+                    .getOptionsPopup()
+                    .select(<value>)
+```
+Sometimes it is needed to check, that the drop-down list contains the required values. 
+To do so use the special `visibleOptions` condition:
+```
+_$(LookupField, <cubaId>)
+                .openOptionsPopup()
+                .shouldHave(visibleOptions(<value>))
+```
+If the popup option contains a lot of values and the necessary values are not displayed 
+on the first page, it is useful to filter the values first:
+
+```
+_$(LookupField, <cubaId>).setFilter(<filter_value>)
+                    .getOptionsPopup()
+                    .shouldHave(visibleOptions(<value>))
+```
