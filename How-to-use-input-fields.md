@@ -28,3 +28,23 @@ _$(LookupField, <cubaId>).setFilter(<filter_value>)
                     .getOptionsPopup()
                     .shouldHave(visibleOptions(<value>))
 ```
+## PickerField
+To set the value to the PickerField, click the lookup button:
+
+```
+_$(Button, 'lookup').click
+```
+This action will open the Lookup screen of the Entity. Here you will be able to select 
+the value from the table, then click the Select button and return to the PickerField component. 
+The selected value will be set to the PickerField component.
+
+To check the values of the PickerField use the special `Conditions.value` condition:
+
+```
+_$(PickerField, byCubaId(<cubaId>))
+                    .shouldHave(Conditions.value(<value>)
+```
+All the standard conditions are also available:
+
+```
+_$(PickerField, byCubaId(<cubaId>)).shouldBe(Conditions.VISIBLE)
