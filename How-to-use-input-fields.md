@@ -6,7 +6,7 @@ Use the `value` attribute to set the value to the TextField
 _$(TextField, byCubaId(<cubaId>))
               .value = 'value';
 ```
-To check the values of the TextField use the special `Conditions.value` condition:
+In order to check the values of the TextField use the special `Conditions.value` condition:
 
 ```java
 _$(TextField, byCubaId(<cubaId>))
@@ -16,15 +16,14 @@ All the standard conditions are also available.
 
 ## DateField
 
-To set the value to the DateField, use the `setDateValue()` method. The value passed to the method must 
+Use the `setDateValue()` method to set the value to the DateField. The value passed to the method must 
 have the following format: `DDMMYYYY`:
 
 ```java
 _$(DateField, byCubaId(<cubaId>))
               .setDateValue(<DDMMYYYY>);
 ```
-To check the values of the DateField use the special `Conditions.value` condition. The value passed to the method must 
-have the following format: `DDMMYYYY`:
+In order to check the values of the DateField use the special `Conditions.value` condition. The value passed to the method must have the following format: `DDMMYYYY`:
 
 ```java
 _$(DateField, byCubaId(<cubaId>))
@@ -34,7 +33,7 @@ All the standard conditions are also available.
 
 ## DateTimeField
 
-To set the value to the DateTimeField, use the `setDateValue()` and `setTimeValue()` methods. The value passed to the date 
+Use the `setDateValue()` and `setTimeValue()` methods to set the value to the DateTimeField. The value passed to the date 
 method must have the following format: `DDMMYYYY`. The value passed to the time method must have the following 
 format: `hhmm`:
 
