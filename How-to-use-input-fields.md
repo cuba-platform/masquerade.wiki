@@ -1,6 +1,7 @@
 ## TextField
 
-To set the value to the TextField, use the `value` attribute
+Use the `value` attribute to set the value to the TextField
+
 ```java
 _$(TextField, byCubaId(<cubaId>))
               .value = 'value';
