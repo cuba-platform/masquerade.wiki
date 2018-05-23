@@ -42,8 +42,7 @@ _$(DateTimeField, byCubaId(<cubaId>))
                   .setDateValue(<DDMMYYYY>)
                   .setTimeValue(<hhmm>);
 ```
-To check the values of the DateTimeField use the special `Conditions.value` condition. The value passed to the method must 
-have the following format: `DDMMYYYY`:
+In order to check the values of the DateTimeField use the special `Conditions.value` condition. The value passed to the method must have the following format: `DDMMYYYY`:
 
 ```java
 _$(DateTimeField, byCubaId(<cubaId>))
@@ -83,7 +82,7 @@ _$(LookupField, <cubaId>).setFilter(<filter_value>)
                 .shouldHave(visibleOptions(<value>));
 ```
 ## PickerField
-To set the value to the PickerField, click the lookup button:
+Click the lookup button to set the value to the PickerField:
 
 ```java
 _$(Button, 'lookup').click;
@@ -92,7 +91,7 @@ This action will open the Lookup screen of the Entity. Here you will be able to 
 the value from the table, then click the Select button and return to the PickerField component. 
 The selected value will be set to the PickerField component.
 
-To check the values of the PickerField use the special `Conditions.value` condition:
+In order to check the values of the PickerField use the special `Conditions.value` condition:
 
 ```java
 _$(PickerField, byCubaId(<cubaId>))
