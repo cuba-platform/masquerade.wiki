@@ -9,6 +9,7 @@ The following conditions are available for all described components:
 * HIDDEN
 
 ## CheckBox
+
 [documentation](https://doc.cuba-platform.com/manual-6.9/gui_CheckBox.html)
 
 Use the `checked` attribute to set the value of the CheckBox to `true`:
