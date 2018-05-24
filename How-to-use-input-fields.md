@@ -12,7 +12,9 @@ The following conditions are available for all described components:
 
 
 [documentation](https://doc.cuba-platform.com/manual-6.9/gui_CheckBox.html)
+
 ![CheckBox](./images/CheckBox.png)
+
 Use the `checked` attribute to set the value of the CheckBox to `true`:
 
 ```java
@@ -31,6 +33,8 @@ Note that there are two special conditions for CheckBox component: `CHECKED` and
 ## TextField
 [documentation](https://doc.cuba-platform.com/manual-6.9/gui_TextField.html)
 
+![CheckBox](./images/textField.png)
+
 Use the `value` attribute to set the value to the TextField
 
 ```java
@@ -47,6 +51,8 @@ All the standard conditions are also available.
 
 ## DateField
 [documentation](https://doc.cuba-platform.com/manual-6.9/gui_DateField.html)
+
+![CheckBox](./images/dateField.png)
 
 Use the `setDateValue()` method to set the value to the DateField. The value passed to the method must 
 have the following format: `DDMMYYYY`:
@@ -65,6 +71,8 @@ All the standard conditions are also available.
 
 ## DateTimeField
 [documentation](https://doc.cuba-platform.com/manual-6.9/gui_DateField.html)
+
+![CheckBox](./images/dateTimeField.png)
 
 Use the `setDateValue()` and `setTimeValue()` methods to set the value to the DateTimeField. The value passed to the date 
 method must have the following format: `DDMMYYYY`. The value passed to the time method must have the following 
@@ -85,6 +93,8 @@ All the standard conditions are also available.
 
 ## LookupField
 [documentation](https://doc.cuba-platform.com/manual-6.9/gui_LookupField.html)
+
+![CheckBox](./images/lookupField.png)
 
 There are two ways to set the value in the LookupField component. The first way is to use `setValue()` method:
 
@@ -117,6 +127,8 @@ _$(LookupField, <cubaId>).setFilter(<filter_value>)
 ```
 ## PickerField
 [documentation](https://doc.cuba-platform.com/manual-6.9/gui_PickerField.html)
+
+![CheckBox](./images/pickerField.png)
 
 Click the lookup button to set the value to the PickerField:
 
