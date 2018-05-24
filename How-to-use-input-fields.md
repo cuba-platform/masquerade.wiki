@@ -10,7 +10,7 @@ The following conditions are available for all described components:
 
 ## CheckBox
 [documentation](https://doc.cuba-platform.com/manual-6.9/gui_CheckBox.html)
-
+image::CheckBox.png[align="center"]
 Use the `checked` attribute to set the value of the CheckBox to `true`:
 
 ```java
