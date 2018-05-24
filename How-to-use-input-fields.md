@@ -1,4 +1,33 @@
+## Standard conditions
+The following conditions are available for all described components:
+* READONLY
+* EDITABLE
+* REQUIRED
+* ENABLED
+* DISABLED
+* VISIBLE
+* HIDDEN
+
+## CheckBox
+[documentation](https://doc.cuba-platform.com/manual-6.9/gui_CheckBox.html)
+
+Use the `checked` attribute to set the value of the CheckBox to `true`:
+
+```java
+_$(CheckBox, byCubaId(<cubaId>))
+              .checked = true;
+```
+In order to check that the value of the CheckBox is set to `true` use the special `CHECKED` condition:
+
+```java
+_$(TextField, byCubaId(<cubaId>))
+              .shouldBe(CHECKED);
+```
+All the standard conditions except the `REQUIRED` are also available. 
+Note that there are two special conditions for CheckBox component: `CHECKED` and `SELECTED`.
+
 ## TextField
+[documentation](https://doc.cuba-platform.com/manual-6.9/gui_TextField.html)
 
 Use the `value` attribute to set the value to the TextField
 
@@ -15,6 +44,7 @@ _$(TextField, byCubaId(<cubaId>))
 All the standard conditions are also available.
 
 ## DateField
+[documentation](https://doc.cuba-platform.com/manual-6.9/gui_DateField.html)
 
 Use the `setDateValue()` method to set the value to the DateField. The value passed to the method must 
 have the following format: `DDMMYYYY`:
@@ -32,6 +62,7 @@ _$(DateField, byCubaId(<cubaId>))
 All the standard conditions are also available.
 
 ## DateTimeField
+[documentation](https://doc.cuba-platform.com/manual-6.9/gui_DateField.html)
 
 Use the `setDateValue()` and `setTimeValue()` methods to set the value to the DateTimeField. The value passed to the date 
 method must have the following format: `DDMMYYYY`. The value passed to the time method must have the following 
@@ -51,6 +82,7 @@ _$(DateTimeField, byCubaId(<cubaId>))
 All the standard conditions are also available.
 
 ## LookupField
+[documentation](https://doc.cuba-platform.com/manual-6.9/gui_LookupField.html)
 
 There are two ways to set the value in the LookupField component. The first way is to use `setValue()` method:
 
@@ -82,6 +114,8 @@ _$(LookupField, <cubaId>).setFilter(<filter_value>)
                 .shouldHave(visibleOptions(<value>));
 ```
 ## PickerField
+[documentation](https://doc.cuba-platform.com/manual-6.9/gui_PickerField.html)
+
 Click the lookup button to set the value to the PickerField:
 
 ```java
