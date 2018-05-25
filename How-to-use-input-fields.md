@@ -11,7 +11,7 @@ The following conditions are available for all described components:
 ## CheckBox
 
 
-[documentation](https://doc.cuba-platform.com/manual-6.9/gui_CheckBox.html)
+[documentation](https://doc.cuba-platform.com/manual-latest/gui_CheckBox.html)
 
 ![CheckBox](./images/CheckBox.png)
 
@@ -31,7 +31,7 @@ All the standard conditions except the `REQUIRED` are also available.
 Note that there are two special conditions for CheckBox component: `CHECKED` and `SELECTED`.
 
 ## TextField
-[documentation](https://doc.cuba-platform.com/manual-6.9/gui_TextField.html)
+[documentation](https://doc.cuba-platform.com/manual-latest/gui_TextField.html)
 
 ![CheckBox](./images/textField.png)
 
@@ -50,7 +50,7 @@ _$(TextField, byCubaId(<cubaId>))
 All the standard conditions are also available.
 
 ## DateField
-[documentation](https://doc.cuba-platform.com/manual-6.9/gui_DateField.html)
+[documentation](https://doc.cuba-platform.com/manual-latest/gui_DateField.html)
 
 ![CheckBox](./images/dateField.png)
 
@@ -70,7 +70,7 @@ _$(DateField, byCubaId(<cubaId>))
 All the standard conditions are also available.
 
 ## DateTimeField
-[documentation](https://doc.cuba-platform.com/manual-6.9/gui_DateField.html)
+[documentation](https://doc.cuba-platform.com/manual-latest/gui_DateField.html)
 
 ![CheckBox](./images/dateTimeField.png)
 
@@ -92,7 +92,7 @@ _$(DateTimeField, byCubaId(<cubaId>))
 All the standard conditions are also available.
 
 ## LookupField
-[documentation](https://doc.cuba-platform.com/manual-6.9/gui_LookupField.html)
+[documentation](https://doc.cuba-platform.com/manual-latest/gui_LookupField.html)
 
 ![CheckBox](./images/lookupField.png)
 
@@ -126,7 +126,7 @@ _$(LookupField, <cubaId>).setFilter(<filter_value>)
                 .shouldHave(visibleOptions(<value>));
 ```
 ## PickerField
-[documentation](https://doc.cuba-platform.com/manual-6.9/gui_PickerField.html)
+[documentation](https://doc.cuba-platform.com/manual-latest/gui_PickerField.html)
 
 ![CheckBox](./images/pickerField.png)
 
@@ -135,8 +135,7 @@ Click the lookup button to set the value to the PickerField:
 ```java
 _$(Button, 'lookup').click;
 ```
-This action will open the Lookup screen of the Entity. Here you will be able to select 
-the value from the table, then click the Select button and return to the PickerField component. 
+This action will open the Lookup screen of the Entity. Here you will be able to select the value from the table, then click the Select button and return to the PickerField component. 
 The selected value will be set to the PickerField component.
 
 In order to check the values of the PickerField use the special `Conditions.value` condition:
