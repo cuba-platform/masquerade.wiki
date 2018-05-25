@@ -46,7 +46,7 @@ _$(TextField, byCubaId(<cubaId>))
 ```
 All the standard conditions are also available.
 
-See [documentation](https://doc.cuba-platform.com/manual-latest/gui_TextField.html)
+See the [documentation](https://doc.cuba-platform.com/manual-latest/gui_TextField.html)
 
 ## DateField
 
@@ -67,7 +67,7 @@ _$(DateField, byCubaId(<cubaId>))
 ```
 All the standard conditions are also available.
 
-See [documentation](https://doc.cuba-platform.com/manual-latest/gui_DateField.html)
+See the [documentation](https://doc.cuba-platform.com/manual-latest/gui_DateField.html)
 ## DateTimeField
 
 ![CheckBox](./images/dateTimeField.png)
@@ -89,7 +89,7 @@ _$(DateTimeField, byCubaId(<cubaId>))
 ```
 All the standard conditions are also available.
 
-See [documentation](https://doc.cuba-platform.com/manual-latest/gui_DateField.html)
+See the [documentation](https://doc.cuba-platform.com/manual-latest/gui_DateField.html)
 ## LookupField
 
 ![CheckBox](./images/lookupField.png)
@@ -123,7 +123,7 @@ _$(LookupField, <cubaId>).setFilter(<filter_value>)
                 .getOptionsPopup()
                 .shouldHave(visibleOptions(<value>));
 ```
-See [documentation](https://doc.cuba-platform.com/manual-latest/gui_LookupField.html)
+See the [documentation](https://doc.cuba-platform.com/manual-latest/gui_LookupField.html)
 ## PickerField
 
 ![CheckBox](./images/pickerField.png)
@@ -148,4 +148,4 @@ All the standard conditions are also available:
 _$(PickerField, byCubaId(<cubaId>))
                 .shouldBe(Conditions.VISIBLE);
 ```
-See [documentation](https://doc.cuba-platform.com/manual-latest/gui_PickerField.html)
+See the [documentation](https://doc.cuba-platform.com/manual-latest/gui_PickerField.html)
