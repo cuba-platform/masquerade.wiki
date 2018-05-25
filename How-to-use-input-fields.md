@@ -10,9 +10,6 @@ The following conditions are available for all described components:
 
 ## CheckBox
 
-
-[documentation](https://doc.cuba-platform.com/manual-latest/gui_CheckBox.html)
-
 ![CheckBox](./images/CheckBox.png)
 
 Use the `checked` attribute to set the value of the CheckBox to `true`:
@@ -30,8 +27,8 @@ _$(TextField, byCubaId(<cubaId>))
 All the standard conditions except the `REQUIRED` are also available. 
 Note that there are two special conditions for CheckBox component: `CHECKED` and `SELECTED`.
 
+See [documentation](https://doc.cuba-platform.com/manual-latest/gui_CheckBox.html)
 ## TextField
-[documentation](https://doc.cuba-platform.com/manual-latest/gui_TextField.html)
 
 ![CheckBox](./images/textField.png)
 
@@ -49,8 +46,9 @@ _$(TextField, byCubaId(<cubaId>))
 ```
 All the standard conditions are also available.
 
+See [documentation](https://doc.cuba-platform.com/manual-latest/gui_TextField.html)
+
 ## DateField
-[documentation](https://doc.cuba-platform.com/manual-latest/gui_DateField.html)
 
 ![CheckBox](./images/dateField.png)
 
@@ -69,8 +67,8 @@ _$(DateField, byCubaId(<cubaId>))
 ```
 All the standard conditions are also available.
 
+See [documentation](https://doc.cuba-platform.com/manual-latest/gui_DateField.html)
 ## DateTimeField
-[documentation](https://doc.cuba-platform.com/manual-latest/gui_DateField.html)
 
 ![CheckBox](./images/dateTimeField.png)
 
@@ -91,8 +89,8 @@ _$(DateTimeField, byCubaId(<cubaId>))
 ```
 All the standard conditions are also available.
 
+See [documentation](https://doc.cuba-platform.com/manual-latest/gui_DateField.html)
 ## LookupField
-[documentation](https://doc.cuba-platform.com/manual-latest/gui_LookupField.html)
 
 ![CheckBox](./images/lookupField.png)
 
@@ -125,8 +123,8 @@ _$(LookupField, <cubaId>).setFilter(<filter_value>)
                 .getOptionsPopup()
                 .shouldHave(visibleOptions(<value>));
 ```
+See [documentation](https://doc.cuba-platform.com/manual-latest/gui_LookupField.html)
 ## PickerField
-[documentation](https://doc.cuba-platform.com/manual-latest/gui_PickerField.html)
 
 ![CheckBox](./images/pickerField.png)
 
@@ -150,3 +148,4 @@ All the standard conditions are also available:
 _$(PickerField, byCubaId(<cubaId>))
                 .shouldBe(Conditions.VISIBLE);
 ```
+See [documentation](https://doc.cuba-platform.com/manual-latest/gui_PickerField.html)
