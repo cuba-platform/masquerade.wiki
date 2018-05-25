@@ -27,7 +27,7 @@ _$(TextField, byCubaId(<cubaId>))
 All the standard conditions except the `REQUIRED` are also available. 
 Note that there are two special conditions for CheckBox component: `CHECKED` and `SELECTED`.
 
-See [documentation](https://doc.cuba-platform.com/manual-latest/gui_CheckBox.html)
+See the [documentation](https://doc.cuba-platform.com/manual-latest/gui_CheckBox.html)
 ## TextField
 
 ![CheckBox](./images/textField.png)
