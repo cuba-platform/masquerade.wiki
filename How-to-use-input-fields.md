@@ -59,11 +59,11 @@ have the following format: `DDMMYYYY`:
 _$(DateField, byCubaId(<cubaId>))
               .setDateValue(<DDMMYYYY>);
 ```
-In order to check the values of the DateField use the special `Conditions.value` condition. The value passed to the method must have the following format: `DDMMYYYY`:
+In order to check the values of the DateField use the special `Conditions.value` condition. The value passed to the method must have the format that used in your system:
 
 ```java
 _$(DateField, byCubaId(<cubaId>))
-                    .shouldHave(Conditions.value(<DDMMYYYY>);
+                    .shouldHave(Conditions.value("23032018");
 ```
 All the standard conditions are also available.
 
@@ -149,3 +149,9 @@ _$(PickerField, byCubaId(<cubaId>))
                 .shouldBe(Conditions.VISIBLE);
 ```
 See the [documentation](https://doc.cuba-platform.com/manual-latest/gui_PickerField.html)
+
+## LookupPickerField
+
+LookupPickerField component combines all options available in the PickerField and LookupField components.
+ 
+See the [documentation](https://doc.cuba-platform.com/manual-latest/gui_LookupPickerField.html)
