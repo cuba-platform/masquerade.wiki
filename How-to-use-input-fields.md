@@ -1,13 +1,3 @@
-## Standard conditions
-The following conditions are available for all described components:
-* READONLY
-* EDITABLE
-* REQUIRED
-* ENABLED
-* DISABLED
-* VISIBLE
-* HIDDEN
-
 ## CheckBox
 
 ![CheckBox](./images/CheckBox.png)
@@ -24,7 +14,7 @@ In order to check that the value of the CheckBox is set to `true` use the specia
 _$(TextField, byCubaId(<cubaId>))
               .shouldBe(CHECKED);
 ```
-All the standard conditions except the `REQUIRED` are also available. 
+All the [standard conditions](https://github.com/cuba-platform/masquerade/wiki/Conditions-and-how-to-use-them) except the `REQUIRED` are also available. 
 Note that there are two special conditions for CheckBox component: `CHECKED` and `SELECTED`.
 
 See the [documentation](https://doc.cuba-platform.com/manual-latest/gui_CheckBox.html)
@@ -44,7 +34,7 @@ In order to check the values of the TextField use the special `Conditions.value`
 _$(TextField, byCubaId(<cubaId>))
               .shouldHave(Conditions.value(<value>);
 ```
-All the standard conditions are also available.
+All the [standard conditions](https://github.com/cuba-platform/masquerade/wiki/Conditions-and-how-to-use-them) are also available.
 
 See the [documentation](https://doc.cuba-platform.com/manual-latest/gui_TextField.html)
 
@@ -65,7 +55,7 @@ In order to check the values of the DateField use the special `Conditions.value`
 _$(DateField, byCubaId(<cubaId>))
                     .shouldHave(Conditions.value("23032018");
 ```
-All the standard conditions are also available.
+All the [standard conditions](https://github.com/cuba-platform/masquerade/wiki/Conditions-and-how-to-use-them) are also available.
 
 See the [documentation](https://doc.cuba-platform.com/manual-latest/gui_DateField.html)
 ## DateTimeField
@@ -87,7 +77,7 @@ In order to check the values of the DateTimeField use the special `Conditions.va
 _$(DateTimeField, byCubaId(<cubaId>))
                   .shouldHave(Conditions.value(<DDMMYYYY>);
 ```
-All the standard conditions are also available.
+All the [standard conditions](https://github.com/cuba-platform/masquerade/wiki/Conditions-and-how-to-use-them) are also available.
 
 See the [documentation](https://doc.cuba-platform.com/manual-latest/gui_DateField.html)
 ## LookupField
@@ -142,7 +132,7 @@ In order to check the values of the PickerField use the special `Conditions.valu
 _$(PickerField, byCubaId(<cubaId>))
                 .shouldHave(Conditions.value(<value>);
 ```
-All the standard conditions are also available:
+All the [standard conditions](https://github.com/cuba-platform/masquerade/wiki/Conditions-and-how-to-use-them) are also available:
 
 ```java
 _$(PickerField, byCubaId(<cubaId>))
