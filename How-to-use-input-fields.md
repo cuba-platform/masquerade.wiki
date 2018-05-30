@@ -154,6 +154,6 @@ See the [documentation](https://doc.cuba-platform.com/manual-latest/gui_PickerFi
 
 ![CheckBox](./images/lookupPickerField.png)
 
-LookupPickerField component combines all options available in the PickerField and LookupField components.
+LookupPickerField component combines all options available in the <<PickerField,PickerField>> and <<LookupField,LookupField>> components.
  
 See the [documentation](https://doc.cuba-platform.com/manual-latest/gui_LookupPickerField.html)
