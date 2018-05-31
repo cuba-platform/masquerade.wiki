@@ -35,11 +35,17 @@ It is recommended to choose such a method, so that the line of code is easily pe
 _$(PickerField, byCubaId('+CollectionString'))
                 .shouldHave(Conditions.value('one, two'));
 
-_$(PickerField, byCubaId('+CollectionString'))
-                .shouldBe(Conditions.VISIBLE);
+_$(LookupPickerField, byCubaId('+CollectionString'))
+                .shouldBe(VISIBLE);
 
 _$(CheckBox, byCubaId('rememberMeCheckBox'))
                 .shouldBe(CHECKED);
+
+_$(TextField, byCubaId('email))
+                .shouldNotHave(Conditions.value('value');
+
+_$(DateField, byCubaId('endDateField'))
+                .shouldNotBe(REQUIRED);
 ```
 
 Assertions play the role of explicit expectations (explicit waits). They wait the condition is satisfied (`visible, enabled, text ("some text")`) until the timeout (`Configuration.timeout` value, which is set by default to 4000 milliseconds) expires.
