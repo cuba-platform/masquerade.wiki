@@ -48,7 +48,7 @@ _$(DateField, byCubaId('endDateField'))
                 .shouldNotBe(REQUIRED);
 ```
 
-Assertions play the role of explicit expectations (explicit waits). They expect a certain condition to be satisfied (`visible, enabled, text ("some text")`) until the particular timeout (`Configuration.timeout` value, which is set by default to 4000 milliseconds) expires. 
+Assertions work as explicit expectations (explicit waits). They expect a certain condition to be satisfied (`visible, enabled, text ("some text")`) until the particular timeout (`Configuration.timeout` value, which is set by default to 4000 milliseconds) expires. 
 
 You can use assertions explicitly to reach the desired state of elements before the action, e.g. :
 ```java
