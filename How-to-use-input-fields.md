@@ -11,7 +11,7 @@ _$(CheckBox, byCubaId(<cubaId>))
 In order to check that the value of the CheckBox is set to `true` use the special `CHECKED` condition:
 
 ```java
-_$(TextField, byCubaId(<cubaId>))
+_$(CheckBox, byCubaId(<cubaId>))
               .shouldBe(CHECKED);
 ```
 All the [standard conditions](https://github.com/cuba-platform/masquerade/wiki/Conditions-and-how-to-use-them) except the `REQUIRED` are also available. 
