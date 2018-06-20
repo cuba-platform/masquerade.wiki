@@ -32,7 +32,7 @@ In order to check the values of the TextField use the special `Conditions.value`
 
 ```java
 _$(TextField, byCubaId(<cubaId>))
-              .shouldHave(Conditions.value(<value>);
+              .shouldHave(Conditions.value(<value>));
 ```
 All the [standard conditions](https://github.com/cuba-platform/masquerade/wiki/Conditions-and-how-to-use-them) are also available.
 
@@ -53,7 +53,7 @@ In order to check the values of the DateField use the special `Conditions.value`
 
 ```java
 _$(DateField, byCubaId(<cubaId>))
-                    .shouldHave(Conditions.value("23032018");
+                    .shouldHave(Conditions.value("23032018"));
 ```
 All the [standard conditions](https://github.com/cuba-platform/masquerade/wiki/Conditions-and-how-to-use-them) are also available.
 
@@ -75,7 +75,7 @@ In order to check the values of the DateTimeField use the special `Conditions.va
 
 ```java
 _$(DateTimeField, byCubaId(<cubaId>))
-                  .shouldHave(Conditions.value(<DDMMYYYY>);
+                  .shouldHave(Conditions.value(<DDMMYYYY>));
 ```
 All the [standard conditions](https://github.com/cuba-platform/masquerade/wiki/Conditions-and-how-to-use-them) are also available.
 
@@ -130,7 +130,7 @@ In order to check the values of the PickerField use the special `Conditions.valu
 
 ```java
 _$(PickerField, byCubaId(<cubaId>))
-                .shouldHave(Conditions.value(<value>);
+                .shouldHave(Conditions.value(<value>));
 ```
 All the [standard conditions](https://github.com/cuba-platform/masquerade/wiki/Conditions-and-how-to-use-them) are also available:
 
