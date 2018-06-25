@@ -95,7 +95,7 @@ If the popup option contains a lot of values and the necessary values are not di
 on the first page, it is useful to filter the values first:
 
 ```java
-_$(LookupField, <cubaId>).setFilter(<filter_value>).getOptionsPopup().shouldHave(visibleOptions("value"));
+_$(LookupField, <cubaId>).setFilter("filter_value").getOptionsPopup().shouldHave(visibleOptions("value"));
 ```
 See the [documentation](https://doc.cuba-platform.com/manual-latest/gui_LookupField.html)
 ## PickerField
