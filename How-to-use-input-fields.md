@@ -13,7 +13,7 @@ In order to check that the value of the CheckBox is set to `true` use the specia
 _$(CheckBox, byCubaId(<cubaId>)).shouldBe(CHECKED);
 ```
 All the [standard conditions](https://github.com/cuba-platform/masquerade/wiki/Conditions-and-how-to-use-them) except the `REQUIRED` are also available. 
-Note that there are two special conditions for CheckBox component: `CHECKED` and `SELECTED`.
+Note that there are two special conditions for the CheckBox component: `CHECKED` and `SELECTED`.
 
 See the [documentation](https://doc.cuba-platform.com/manual-latest/gui_CheckBox.html)
 ## TextField
@@ -38,8 +38,7 @@ See the [documentation](https://doc.cuba-platform.com/manual-latest/gui_TextFiel
 
 ![CheckBox](./images/dateField.png)
 
-Use the `setDateValue()` method to set the value to the DateField. The value passed to the method must 
-have the following format: `DDMMYYYY`:
+Use the `setDateValue()` method to set the value to the DateField. The value passed to the method depends on the locale that used in the application. For example, if the date has the following format `DDMMYYYY`, the value should be passed as it is given below:
 
 ```java
 _$(DateField, byCubaId(<cubaId>)).setDateValue(<DDMMYYYY>);
@@ -56,9 +55,7 @@ See the [documentation](https://doc.cuba-platform.com/manual-latest/gui_DateFiel
 
 ![CheckBox](./images/dateTimeField.png)
 
-Use the `setDateValue()` and `setTimeValue()` methods to set the value to the DateTimeField. The value passed to the date 
-method must have the following format: `DDMMYYYY`. The value passed to the time method must have the following 
-format: `hhmm`:
+Use the `setDateValue()` and `setTimeValue()` methods to set the value to the DateTimeField. The value passed to the method depends on the locale that used in the application. For example, if the date has the format `DDMMYYYY` and the time has the format `hhmm`, the value should be passed as it is given below:
 
 ```java
 _$(DateTimeField, byCubaId(<cubaId>)).setDateValue(<DDMMYYYY>).setTimeValue(<hhmm>);
