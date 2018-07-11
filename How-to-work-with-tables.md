@@ -3,8 +3,7 @@
 
 Use table actions, that assigned to the buttons in the standard screen to add a new value to the table.
 
-Suppose that you need to change the particular row in the table,`selectRow(By rowBy)` method may be used for this purpose.
-This method allows selecting a particular row using the following selectors (see the Java doc for details):
+Use `selectRow(By rowBy)` to select the particular row in the table. This method allows selecting a particular row using the following selectors (see the Java doc for details):
 * Selectors#byText(String)
 * Selectors#byCells(String...)
 * Selectors#withText(String)
@@ -15,7 +14,7 @@ This method allows selecting a particular row using the following selectors (see
 ```
 _$(Table.class, "<cuba-id>").selectRow(By rowBy)
 ```
-The only way to open an entity for editing is by using the 'Edit' button.
+After the row selecting you may open an entity for editing is by using the 'Edit' button.
 
 If there is a need to select several rows at the same time, then you can use the `selectRows(By rowBy)` method. This method works similar to the single row selection
 
