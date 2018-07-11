@@ -14,7 +14,7 @@ Use the `selectRow(By rowBy)` method to select the particular row in the table. 
 ```
 _$(Table.class, "<cuba-id>").selectRow(By rowBy)
 ```
-After the row selecting you may open an entity for editing is by using the 'Edit' button.
+After the row selecting you may open an entity for editing by using the 'Edit' button.
 
 If there is a need to select several rows at the same time, then you can use the `selectRows(By rowBy)` method. This method works similar to the single row selection
 
