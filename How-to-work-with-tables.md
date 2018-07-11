@@ -3,7 +3,7 @@
 
 Use table actions, that assigned to the buttons in the standard screen to add a new value to the table.
 
-Use `selectRow(By rowBy)` to select the particular row in the table. This method allows selecting a particular row using the following selectors (see the Java doc for details):
+Use the `selectRow(By rowBy)` method to select the particular row in the table. This method allows selecting a particular row using the following selectors (see the Java doc for details):
 * Selectors#byText(String)
 * Selectors#byCells(String...)
 * Selectors#withText(String)
