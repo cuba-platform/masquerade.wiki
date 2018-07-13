@@ -22,7 +22,19 @@ If there is a need to select several rows at the same time, then you can use the
 _$(Table.class, "<cuba-id>").selectRows(By rowBy)
 ```
 
-After the entity creation or editing, you may need to check that the changes were saved in the table.
+After the entity creation or editing, you may need to check that the changes were saved in the table. Use the `getCell(By cellBy)` method for this purpose.
+This method allows selecting a particular cell using the following selectors (see the Java doc for details):
+
+* Selectors#byText(String)
+* Selectors#withText(String)
+* Selectors#byClassName(String)
+* Selectors#byRowIndex(int)
+* Selectors#byRowColIndexes(int, int)
+
+For example, the user's name was changed and you need to check that the changes are saved:
+```
+_$(Table.class, "<cuba-id>").getCell(By cellBy).shouldHave(exactText("<Text>"))
+```
 
 
 ## DataGrid
