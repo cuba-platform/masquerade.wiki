@@ -3,7 +3,7 @@
 
 Use table actions, that assigned to the buttons in the standard screen to add a new value to the table.
 
-Use the `selectRow(By rowBy)` method to select the particular row in the table. This method allows selecting a particular row using the following selectors (see the Java doc for details):
+Use the `selectRow(By rowBy)` method to select the particular row in the table. This method allows selecting by the following selectors (see the Java doc for details):
 * Selectors#byText(String)
 * Selectors#byCells(String...)
 * Selectors#withText(String)
@@ -45,6 +45,6 @@ _$(Table.class, "<tableId>").sort("<columnId>", Table.SortDirection.DESCENDING)
 ## DataGrid
 ![DataGrid](./images/dataGrid.png)
 
-DataGrid has the same methods for row selection, sorting and cells checking as a Table. Also, DataGrid has methods
+DataGrid has the same methods for the row selection, sorting and cells checking as a Table. Also, DataGrid has methods
 for the header cell selecting and the method that returns [details row information](https://doc.cuba-platform.com/manual-latest/gui_DataGrid.html#gui_DataGrid_setDetailsGenerator).
 
