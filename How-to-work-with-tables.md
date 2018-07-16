@@ -44,3 +44,7 @@ _$(Table.class, "<tableId>").sort("<columnId>", Table.SortDirection.DESCENDING)
 
 ## DataGrid
 ![DataGrid](./images/dataGrid.png)
+
+DataGrid has the same methods for row selection, sorting and cells checking as a Table. Also, DataGrid has methods
+for the header cell selecting and the method that returns [details row information](https://doc.cuba-platform.com/manual-latest/gui_DataGrid.html#gui_DataGrid_setDetailsGenerator).
+
