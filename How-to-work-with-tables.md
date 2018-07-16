@@ -36,6 +36,11 @@ For example, the user's name was changed and you need to check that the changes 
 _$(Table.class, "<cuba-id>").getCell(By cellBy).shouldHave(exactText("<Text>"))
 ```
 
+Let's assume, that you need to sort table data by the particular column. Use the `sort()` method for this purpose. This method has two arguments: column id and the sort direction.
+Here `columnId` is the `cubaId` of the column, sort direction is an enumeration with the three values: ASCENDING, DESCENDING and NONE.
+```
+_$(Table.class, "<tableId>").sort("<columnId>", Table.SortDirection.DESCENDING)
+```
 
 ## DataGrid
 ![DataGrid](./images/dataGrid.png)
