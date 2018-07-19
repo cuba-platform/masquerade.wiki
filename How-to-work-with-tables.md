@@ -43,7 +43,7 @@ _$(Table.class, "<tableId>").sort("<columnId>", Table.SortDirection.DESCENDING);
 ### Examples
 Let's assume that you want to select all users with "Company" group:
 ```
-_$(UserBrowserclass).usersTable.selectRows(withText("Company"));
+_$(UserBrowser.class).usersTable.selectRows(withText("Company"));
 ```
 The further instructions describe a more complicated example when we need to select all users with the same name and group:
 ```
