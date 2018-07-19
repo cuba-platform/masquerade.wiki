@@ -47,11 +47,14 @@ _$(UserBrowser.class).usersTable.selectRows(withText("Company"));
 ```
 The further instructions describe a more complicated example when we need to select all users with the same name and group:
 ```
-_$(UserBrowser.class).usersTable.selectRows(Selectors.byCells("Company", "Same User"));
+_$(UserBrowser.class).usersTable
+    .selectRows(Selectors.byCells("Company", "Same User"));
 ```
 The code provided below allows selecting the particular row by the cell and check, that this row contains the necessary text.
 ```
-_$(UserBrowser.class).usersTable.selectRow(Selectors.byCells("Administrator")).shouldHave(Condition.text("admin"));
+_$(UserBrowser.class).usersTable
+    .selectRow(Selectors.byCells("Administrator"))
+    .shouldHave(Condition.text("admin"));
 ```
 ## DataGrid
 ![DataGrid](./images/dataGrid.png)
@@ -61,5 +64,7 @@ for the header cell selecting and the method that returns [details row informati
 
 The further instructions describe how to check the visibility of the details row:
 ```
-_$(DataGrid.class, "informationDataGrid").getDetailsRow().$(byXpath("//*[contains(@class, 'v-verticallayout')]")).shouldBe(visible);
+_$(DataGrid.class, "informationDataGrid").getDetailsRow()
+    .$(byXpath("//*[contains(@class, 'v-verticallayout')]"))
+    .shouldBe(visible);
 ```
