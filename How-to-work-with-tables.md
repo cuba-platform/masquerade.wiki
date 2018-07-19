@@ -61,5 +61,5 @@ for the header cell selecting and the method that returns [details row informati
 
 The further instructions describe how to check the visibility of the details row:
 ```
-_$(DataGrid.class, "informationDataGrid").getDetailsRow().$(byXpath("//*[contains(@class, 'v-verticallayout')]"))                  .shouldBe(visible);
+_$(DataGrid.class, "informationDataGrid").getDetailsRow().$(byXpath("//*[contains(@class, 'v-verticallayout')]"))  .shouldBe(visible);
 ```
