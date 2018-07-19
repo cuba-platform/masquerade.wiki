@@ -12,14 +12,14 @@ Use the `selectRow(By rowBy)` method to select the particular row in the table. 
 * Selectors#byIndex(int)
 
 ```
-_$(Table.class, "<cuba-id>").selectRow(By rowBy)
+_$(Table.class, "<cuba-id>").selectRow(By rowBy);
 ```
 After the row selecting you can open an entity for editing by using the 'Edit' button.
 
 If there is a need to select several rows at the same time, then you can use the `selectRows(By rowBy)` method. This method works similar to the single row selection
 
 ```
-_$(Table.class, "<cuba-id>").selectRows(By rowBy)
+_$(Table.class, "<cuba-id>").selectRows(By rowBy);
 ```
 After the entity creation or editing, you may need to check that the changes were saved in the table. Use the `getCell(By cellBy)` method for this purpose.
 This method allows selecting a particular cell using the following selectors (see the Java doc for details):
@@ -32,22 +32,22 @@ This method allows selecting a particular cell using the following selectors (se
 
 For example, the user's name was changed and you need to check that the changes are saved:
 ```
-_$(Table.class, "<cuba-id>").getCell(By cellBy).shouldHave(exactText("<Text>"))
+_$(Table.class, "<cuba-id>").getCell(By cellBy).shouldHave(exactText("<Text>"));
 ```
 
 Let's assume, that you need to sort table data by the particular column. Use the `sort()` method for this purpose. This method has two arguments: column id and the sort direction.
 Here `columnId` is the `cubaId` of the column, sort direction is an enumeration with the three values: ASCENDING, DESCENDING and NONE.
 ```
-_$(Table.class, "<tableId>").sort("<columnId>", Table.SortDirection.DESCENDING)
+_$(Table.class, "<tableId>").sort("<columnId>", Table.SortDirection.DESCENDING);
 ```
 ### Examples
 Let's assume that you want to select all users with "Company" group:
 ```
-_$(UserBrowserclass).usersTable.selectRows(withText("Company"))
+_$(UserBrowserclass).usersTable.selectRows(withText("Company"));
 ```
 The further instructions describe a more complicated example when we need to select all users with the same name and group:
 ```
-_$(UserBrowser).usersTable.selectRows(Selectors.byCells("Company", "Same User"))
+_$(UserBrowser.class).usersTable.selectRows(Selectors.byCells("Company", "Same User"));
 ```
 ## DataGrid
 ![DataGrid](./images/dataGrid.png)
