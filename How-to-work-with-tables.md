@@ -49,9 +49,17 @@ The further instructions describe a more complicated example when we need to sel
 ```
 _$(UserBrowser.class).usersTable.selectRows(Selectors.byCells("Company", "Same User"));
 ```
+The code provided below allows selecting the particular row by the cell and check, that this row contains the necessary text.
+```
+_$(UserBrowser.class).usersTable.selectRow(Selectors.byCells("Administrator")).shouldHave(Condition.text("admin"));
+```
 ## DataGrid
 ![DataGrid](./images/dataGrid.png)
 
 DataGrid has the same methods for the row selection, sorting and cells checking as a Table. Also, DataGrid has methods
 for the header cell selecting and the method that returns [details row information](https://doc.cuba-platform.com/manual-latest/gui_DataGrid.html#gui_DataGrid_setDetailsGenerator).
 
+The further instructions describe how to check the visibility of the details row:
+```
+_$(DataGrid.class, "informationDataGrid").getDetailsRow().$(byXpath("//*[contains(@class, 'v-verticallayout')]"))                  .shouldBe(visible);
+```
