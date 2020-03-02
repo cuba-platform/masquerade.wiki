@@ -32,19 +32,19 @@ shouldNotHave(Condition);
 ```
 When choosing a method to use, consider the perception of the resulting code. It is more preferable if code lines are easy to read, like common phrases, e.g.:
 ```java
-_$(PickerField, byCubaId('+CollectionString'))
+$c(PickerField, byCubaId('+CollectionString'))
                 .shouldHave(Conditions.value('one, two'));
 
-_$(LookupPickerField, byCubaId('+CollectionString'))
+$c(LookupPickerField, byCubaId('+CollectionString'))
                 .shouldBe(VISIBLE);
 
-_$(CheckBox, byCubaId('rememberMeCheckBox'))
+$c(CheckBox, byCubaId('rememberMeCheckBox'))
                 .shouldBe(CHECKED);
 
-_$(TextField, byCubaId('email))
+$c(TextField, byCubaId('email))
                 .shouldNotHave(Conditions.value('value');
 
-_$(DateField, byCubaId('endDateField'))
+$c(DateField, byCubaId('endDateField'))
                 .shouldNotBe(REQUIRED);
 ```
 
@@ -52,6 +52,6 @@ Assertions work as explicit expectations (explicit waits). They expect a certain
 
 You can use assertions explicitly to reach the desired state of elements before the action, e.g. :
 ```java
-_$(Button, 'create').shouldBe(ENABLED).click();
+$c(Button, 'create').shouldBe(ENABLED).click();
 ```
                     
