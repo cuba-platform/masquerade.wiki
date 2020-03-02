@@ -5,12 +5,12 @@
 Use the `checked` attribute to set the value of the CheckBox to `true`:
 
 ```java
-_$(CheckBox, byCubaId(<cubaId>)).checked = true;
+$c(CheckBox, byCubaId(<cubaId>)).checked = true;
 ```
 In order to check that the value of the CheckBox is set to `true` use the special `CHECKED` condition:
 
 ```java
-_$(CheckBox, byCubaId(<cubaId>)).shouldBe(CHECKED);
+$c(CheckBox, byCubaId(<cubaId>)).shouldBe(CHECKED);
 ```
 All the [standard conditions](https://github.com/cuba-platform/masquerade/wiki/Conditions-and-how-to-use-them) except the `REQUIRED` are also available. 
 Note that there are two special conditions for the CheckBox component: `CHECKED` and `SELECTED`.
@@ -23,12 +23,12 @@ See the [documentation](https://doc.cuba-platform.com/manual-latest/gui_CheckBox
 Use the `value` attribute to set the value to the TextField
 
 ```java
-_$(TextField, byCubaId(<cubaId>)).value = "value";
+$c(TextField, byCubaId(<cubaId>)).value = "value";
 ```
 In order to check the values of the TextField use the special `Conditions.value` condition:
 
 ```java
-_$(TextField, byCubaId(<cubaId>)).shouldHave(Conditions.value("value"));
+$c(TextField, byCubaId(<cubaId>)).shouldHave(Conditions.value("value"));
 ```
 All the [standard conditions](https://github.com/cuba-platform/masquerade/wiki/Conditions-and-how-to-use-them) are also available.
 
@@ -38,15 +38,15 @@ See the [documentation](https://doc.cuba-platform.com/manual-latest/gui_TextFiel
 
 ![CheckBox](./images/dateField.png)
 
-Use the `setDateValue()` method to set the value to the DateField. The value passed to the method depends on the locale that used in the application. For example, if the date has the following format `DDMMYYYY`, the value should be passed as it is given below:
+Use the `setDateValue()` method to set the value to the DateField. The value passed to the method depends on the locale used in the application. For example, if the date has the following format `DDMMYYYY`, the value should be passed as it is given below:
 
 ```java
-_$(DateField, byCubaId(<cubaId>)).setDateValue(<DDMMYYYY>);
+$c(DateField, byCubaId(<cubaId>)).setDateValue(<DDMMYYYY>);
 ```
-In order to check the values of the DateField use the special `Conditions.value` condition. The value passed to the method must have the format that used in your system:
+In order to check the values of the DateField use the special `Conditions.value` condition. The value passed to the method must have the format used in your system:
 
 ```java
-_$(DateField, byCubaId(<cubaId>)).shouldHave(Conditions.value("23032018"));
+$c(DateField, byCubaId(<cubaId>)).shouldHave(Conditions.value("23032018"));
 ```
 All the [standard conditions](https://github.com/cuba-platform/masquerade/wiki/Conditions-and-how-to-use-them) are also available.
 
@@ -58,12 +58,12 @@ See the [documentation](https://doc.cuba-platform.com/manual-latest/gui_DateFiel
 Use the `setDateValue()` and `setTimeValue()` methods to set the value to the DateTimeField. The value passed to the method depends on the locale that used in the application. For example, if the date has the format `DDMMYYYY` and the time has the format `hhmm`, the value should be passed as it is given below:
 
 ```java
-_$(DateTimeField, byCubaId(<cubaId>)).setDateValue(<DDMMYYYY>).setTimeValue(<hhmm>);
+$c(DateTimeField, byCubaId(<cubaId>)).setDateValue(<DDMMYYYY>).setTimeValue(<hhmm>);
 ```
 In order to check the values of the DateTimeField use the special `Conditions.value` condition. The value passed to the method must have the following format: `DDMMYYYY`:
 
 ```java
-_$(DateTimeField, byCubaId(<cubaId>)).shouldHave(Conditions.value(<DDMMYYYY>));
+$c(DateTimeField, byCubaId(<cubaId>)).shouldHave(Conditions.value(<DDMMYYYY>));
 ```
 All the [standard conditions](https://github.com/cuba-platform/masquerade/wiki/Conditions-and-how-to-use-them) are also available.
 
@@ -75,24 +75,24 @@ See the [documentation](https://doc.cuba-platform.com/manual-latest/gui_DateFiel
 There are two ways to set the value in the LookupField component. The first way is to use `setValue()` method:
 
 ```java
-_$(LookupField, byCubaId(<cubaId>)).setValue(<value>);
+$c(LookupField, byCubaId(<cubaId>)).setValue(<value>);
 ```
 Another way is to filter the drop-down list and select the required value from the filtered list:
 
 ```java
-_$(LookupField, <cubaId>).setFilter(<filter_value>).getOptionsPopup().select("value");
+$c(LookupField, <cubaId>).setFilter(<filter_value>).getOptionsPopup().select("value");
 ```
 Sometimes we need to check if the drop-down list contains the required values. 
 To do so use the special `visibleOptions` condition:
 
 ```java
-_$(LookupField, <cubaId>).openOptionsPopup().shouldHave(visibleOptions("value"));
+$c(LookupField, <cubaId>).openOptionsPopup().shouldHave(visibleOptions("value"));
 ```
 If the popup option contains a lot of values and the necessary values are not displayed 
 on the first page, it is useful to filter the values first:
 
 ```java
-_$(LookupField, <cubaId>).setFilter("filter_value").getOptionsPopup().shouldHave(visibleOptions("value"));
+$c(LookupField, <cubaId>).setFilter("filter_value").getOptionsPopup().shouldHave(visibleOptions("value"));
 ```
 See the [documentation](https://doc.cuba-platform.com/manual-latest/gui_LookupField.html)
 ## PickerField
@@ -102,7 +102,7 @@ See the [documentation](https://doc.cuba-platform.com/manual-latest/gui_LookupFi
 Click the lookup button to set the value to the PickerField:
 
 ```java
-_$(PickerField, byCubaId(<cubaId>)).triggerAction(HasActions.OPEN);
+$c(PickerField, byCubaId(<cubaId>)).triggerAction(HasActions.OPEN);
 ```
 This action will open the Lookup screen of the Entity. Here you will be able to select the value from the table, then click the Select button and return to the PickerField component. 
 The selected value will be set to the PickerField component.
@@ -110,12 +110,12 @@ The selected value will be set to the PickerField component.
 In order to check the values of the PickerField use the special `Conditions.value` condition:
 
 ```java
-_$(PickerField, byCubaId(<cubaId>)).shouldHave(Conditions.value("value"));
+$c(PickerField, byCubaId(<cubaId>)).shouldHave(Conditions.value("value"));
 ```
 All the [standard conditions](https://github.com/cuba-platform/masquerade/wiki/Conditions-and-how-to-use-them) are also available:
 
 ```java
-_$(PickerField, byCubaId(<cubaId>)).shouldBe(Conditions.VISIBLE);
+$c(PickerField, byCubaId(<cubaId>)).shouldBe(Conditions.VISIBLE);
 ```
 See the [documentation](https://doc.cuba-platform.com/manual-latest/gui_PickerField.html)
 
