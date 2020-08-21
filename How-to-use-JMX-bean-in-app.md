@@ -1,5 +1,5 @@
 ## How to allow JMX connection in the project
-This section describes Tomcat startup configuration required for a remote connection of JMX tools.
+This section describes Tomcat startup configuration required for a remote connection of JMX tools. For more information see CUBA [documentation](https://doc.cuba-platform.com/manual-7.2/jmx_remote_access_tomcat_windows.html).
 
 Edit bin/setenv.bat in the following way:
 
