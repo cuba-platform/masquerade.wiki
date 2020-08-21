@@ -35,8 +35,9 @@ CATALINA_OPTS="$CATALINA_OPTS \\
 JPDA_OPTS="-Xrunjdwp:transport=dt_socket,address=8787,server=y,suspend=n"
 ```
 # How to use JMX bean in-app
+Let's assume that you need a JMX bean that will perform operations for UI testing, for example, terminates sessions by user logins and terminates all non-system sessions. You've created bean interface UiTestSupportMBean with necessary methods and bean class UiTestSupport that implements the interface.
 
-Let's assume that the project contains the following interface:
+To use this JMX bean in UI tests you need to create a public interface with `@JmxName` annotation in the same package with tests:
 ```
 @JmxName("app-core.rent:type=UiTestSupport")
 public interface UiTestSupport {
@@ -45,7 +46,7 @@ public interface UiTestSupport {
     String killAllSessions();
 }
 ```
-`@JmxName` - annotation provided by Masquerade connector.
+`@JmxName` - annotation provided by Masquerade connector. It is used to refer to JMX bean class: first, you need to set module contains the bean, than project name and bean class.
 Also, Masquerade connector contain`Connectors` factory that provides proxy objects for remote services. To use the JMX bean method in app use `jmx` method from the factory:
 ```
 Connectors.jmx(UiTestSupport.class)
