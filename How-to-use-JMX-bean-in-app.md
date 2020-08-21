@@ -1,4 +1,4 @@
-# How to allow JMX connection in the project
+## How to allow JMX connection in the project
 This section describes Tomcat startup configuration required for a remote connection of JMX tools.
 
 Edit bin/setenv.bat in the following way:
@@ -34,7 +34,7 @@ CATALINA_OPTS="$CATALINA_OPTS \\
 
 JPDA_OPTS="-Xrunjdwp:transport=dt_socket,address=8787,server=y,suspend=n"
 ```
-# How to use JMX bean in-app
+## How to use JMX bean in-app
 Let's assume that you need a JMX bean that will perform operations for UI testing, for example, terminates sessions by user logins and terminates all non-system sessions. You've created bean interface UiTestSupportMBean with necessary methods and bean class UiTestSupport that implements the interface.
 
 To use this JMX bean in UI tests you need to create a public interface with `@JmxName` annotation in the same package with tests:
